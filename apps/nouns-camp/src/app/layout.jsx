@@ -84,10 +84,10 @@ const beforeInteractive = () => {
 
 const fetchConfig = async () => {
   try {
-    const [canaryAccounts = [], betaAccounts = []] = await Promise.all([
+    const [canaryAccounts = [], betaAccounts = []] = [[],[]]/*await Promise.all([
       getConfig("canary-accounts"),
       getConfig("beta-accounts"),
-    ]);
+    ]);*/
     return { canaryAccounts, betaAccounts };
   } catch (e) {
     console.error(e);
